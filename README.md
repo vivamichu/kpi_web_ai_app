@@ -1,6 +1,6 @@
 # KPI Evaluation System with AI Analytics
 
-This project is a **production-ready KPI evaluation web application** designed to monitor, analyze, and improve employee performance using **data-driven analytics and AI-powered insights**.
+This project is a **production-ready Key Performance Index evaluation web application** designed to monitor, analyze, and improve employee performance using **data-driven analytics and AI-powered insights**.
 
 The system is currently **deployed and actively used in a real organizational environment**.  
 Due to ongoing production use and sensitive internal data, the **source code is closed-source** and not publicly available.
