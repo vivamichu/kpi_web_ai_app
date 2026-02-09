@@ -1,4 +1,4 @@
-# KPI Evaluation System with AI Analytics
+# KPI System with AI Analytics
 
 This project is a **production-ready Key Performance Index evaluation web application** designed to monitor, analyze, and improve employee performance using **data-driven analytics and AI-powered insights**.
 
